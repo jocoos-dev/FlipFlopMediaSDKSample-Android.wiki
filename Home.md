@@ -1,9 +1,24 @@
 # FlipFlop Media SDK for Android
 
 ## 요구사항
- - minSDK 19 이상
+ - API 레벨 19 이상
 
 ## 설치
+
+ - 최상위 build.gradle에 다음 항목을 추가한다.
+```
+allprojects {
+    repositories {
+        maven { url 'https://dl.bintray.com/jocoos/flipflop/' }
+    }
+}
+```
+ - 프로젝트의 build.gradle에 다음 항목을 추가한다.
+```
+implementation('com.jocoos.flipflop:flipflop-media-sdk:0.7.21@aar') {
+    transitive = true
+}
+```
 
 ## 권한 설정
  - FlipFlop Media SDK를 사용하여 앱 개발시 아래의 권한을 넣어주어야 한다.
