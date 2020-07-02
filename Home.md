@@ -9,14 +9,13 @@
 ```
 allprojects {
     repositories {
-        maven { url 'https://jitpack.io' }
         maven { url 'https://dl.bintray.com/jocoos/flipflop/' }
     }
 }
 ```
  - 프로젝트의 build.gradle에 다음 항목을 추가한다.
 ```
-implementation('com.jocoos.flipflop:flipflop-media-sdk:0.7.22@aar') {
+implementation('com.jocoos.flipflop:flipflop-media-sdk:0.7.28@aar') {
     transitive = true
 }
 ```
