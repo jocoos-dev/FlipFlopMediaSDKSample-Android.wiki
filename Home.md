@@ -15,7 +15,7 @@ allprojects {
 ```
  - 프로젝트의 build.gradle에 다음 항목을 추가한다.
 ```
-implementation('com.jocoos.flipflop:flipflop-media-sdk:0.7.28@aar') {
+implementation('com.jocoos.flipflop:flipflop-media-sdk:0.7.29@aar') {
     transitive = true
 }
 ```
