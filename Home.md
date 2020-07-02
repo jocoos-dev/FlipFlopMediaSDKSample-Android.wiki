@@ -9,6 +9,7 @@
 ```
 allprojects {
     repositories {
+        maven { url 'https://jitpack.io' }
         maven { url 'https://dl.bintray.com/jocoos/flipflop/' }
     }
 }
